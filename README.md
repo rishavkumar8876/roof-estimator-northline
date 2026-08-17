@@ -4,11 +4,10 @@ A config-driven roof estimator and owner panel, built for Northline Roofing & Ex
 
 ## Live links
 
-- Public estimator: `<ADD_YOUR_DEPLOYED_URL_HERE>`
-- Owner panel: `<ADD_YOUR_DEPLOYED_URL_HERE>/admin/login`
-- Test login: username `admin`, password `roofing2026!` (change via `ADMIN_USERNAME`/`ADMIN_PASSWORD` env vars before a real launch)
+- Public estimator: https://roof-estimator-northline.vercel.app/
+- Owner panel: https://roof-estimator-northline.vercel.app/admin/login/
+- Test login: username `admin`, password `roofing2026!`
 
-> Fill in the live URLs above after deploying — see "Deploying" below.
 
 ## Project structure
 
